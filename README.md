@@ -9,6 +9,8 @@
 
 Keep your team's mandate, initiatives, decisions, operational health, and cadence together so every planning cycle and status update starts from the same durable context. Works out of the box with plain Markdown and copy-pasted notes, or plugs into live tools via optional MCP connectors.
 
+**Prefer Notion?** [EM OS for Notion](https://sendilkumarn.gumroad.com/l/em-os-notion) is the same system as a ready-made template, with linked databases, live alerts and a private hub for 1:1s. There is a free Lite version and paid full versions.
+
 **[Use this template](https://github.com/sendilkumarn/em-os/generate)** · **[Full worked example](examples/platform-team/README.md)** · **[12 EM Skills](skills/README.md)** · **[Share an idea / Discussions](https://github.com/sendilkumarn/em-os/discussions)**
 
 ---
