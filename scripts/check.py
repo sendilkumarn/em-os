@@ -52,7 +52,7 @@ PRIVACY_CONTENT_PATTERNS = [
 
 # Tracked scaffolding folders exempt from privacy keyword checks (they explain the privacy rules).
 PRIVACY_EXEMPT_PREFIXES = ("templates/", "skills/", "docs/", "examples/", "scripts/", ".github/")
-PRIVACY_EXEMPT_FILES = {"README.md", "AGENTS.md", "CLAUDE.md", "LICENSE"}
+PRIVACY_EXEMPT_FILES = {"README.md", "AGENTS.md", "CLAUDE.md", "LICENSE", "CONTRIBUTING.md", "CHANGELOG.md"}
 
 
 class Report:

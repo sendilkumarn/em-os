@@ -1,0 +1,38 @@
+name: Propose a new EM skill
+description: Suggest a recurring Engineering Management workflow to add to EM OS
+title: "[Skill]: "
+labels: ["enhancement", "skill"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a new EM OS skill! Real-world EM workflows beat theoretical ones—share the recurring chore you want streamlined.
+  - type: input
+    id: skill-name
+    attributes:
+      label: Proposed skill name
+      description: Short kebab-case name (e.g., `em-hiring-loop`, `em-skip-level`, `em-vendor-eval`)
+      placeholder: em-hiring-loop
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What EM problem or recurring loop does this solve?
+      description: When do you run this workflow, and what inputs do you usually start from?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output & destination
+      description: Should outputs live in a tracked folder (`projects/`, `decisions/`, `operations/`, `cadence/`), in chat only, or in gitignored `/local/`?
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy & safety check
+      options:
+        - label: This workflow keeps private 1:1, performance, compensation, and HR records out of git-tracked folders.
+          required: true

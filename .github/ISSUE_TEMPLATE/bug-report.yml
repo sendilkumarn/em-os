@@ -1,0 +1,25 @@
+name: Bug report or guardrail issue
+description: Report a broken script, validator false positive, or template/skill bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (please do not include private company or employee data).
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Command run (e.g., `python3 scripts/check.py`) or agent prompt used.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and AI agent used (e.g., macOS 15, Python 3.12, Claude Code / Codex).
+      placeholder: macOS, Python 3.12, Codex
